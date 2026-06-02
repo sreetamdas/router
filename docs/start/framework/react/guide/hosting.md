@@ -113,6 +113,12 @@ pnpm run deploy
 
 Deploy your application to Cloudflare Workers using their one-click deployment process, and you're ready to go!
 
+#### Prerendering with build-time environment variables
+
+TanStack Start prerendering runs during your build. If a prerendered route reads environment variables, make those variables available to the build environment as well as the Worker runtime.
+
+When using Cloudflare Workers Builds, set `CLOUDFLARE_INCLUDE_PROCESS_ENV=true` in your build settings and provide any required variables there. See the [Cloudflare TanStack Start guide](https://developers.cloudflare.com/workers/framework-guides/web-apps/tanstack-start/#prerendering-data-sources) for more details.
+
 A full TanStack Start example for Cloudflare Workers is available [here](https://github.com/TanStack/router/tree/main/examples/react/start-basic-cloudflare).
 
 ### Netlify ⭐ _Official Partner_
